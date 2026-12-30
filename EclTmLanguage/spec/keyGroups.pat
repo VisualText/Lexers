@@ -9,7 +9,7 @@
 @NODES _ROOT
 
 @CHECK
-if (N("level",1) != N("level",3)) fail();
+if (N1.level != N3.level) fail();
 @POST
 single();
 
@@ -22,7 +22,7 @@ _keyGroup <-
     @@
 	
 @CHECK
-if (N("level",1) != N("level",3)) fail();
+if (N1.level != N3.level) fail();
 @POST
 single();
 	

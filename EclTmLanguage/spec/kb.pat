@@ -10,12 +10,12 @@
 
 take("C:\\git\\nlp\\analyzers\\kbs\\EclKeywords.kb");
 
-G("ecl") = findconcept(findroot(),"ecl");
-if (!G("ecl")) makeconcept(findroot(),"ecl");
-rmchildren(G("ecl"));
+G.ecl = findconcept(findroot(),"ecl");
+if (!G.ecl) makeconcept(findroot(),"ecl");
+rmchildren(G.ecl);
 
-G("lists") = findconcept(findroot(),"lists");
-if (!G("lists")) makeconcept(findroot(),"lists");
-rmchildren(G("lists"));
+G.lists = findconcept(findroot(),"lists");
+if (!G.lists) makeconcept(findroot(),"lists");
+rmchildren(G.lists);
 
 @@CODE

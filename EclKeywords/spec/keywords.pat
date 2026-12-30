@@ -9,8 +9,8 @@
 @PATH _ROOT _catGroup
 
 @POST
-addstrval(X("con",2),"keyword", N("$text",7));
-G("count")++;
+addstrval(X2.con,"keyword", N7.$text);
+G.count++;
 single();
 
 @RULES

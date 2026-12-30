@@ -12,7 +12,7 @@
 <2,2> vareq("level",1);
 <4,4> vareq("level",1);
 @POST
-S("zone") = "pattern";
+S.zone = "pattern";
 single();
 
 @RULES
@@ -27,7 +27,7 @@ _zonePattern <-
 <2,2> vareq("level",1);
 <4,4> vareq("level",1);
 @POST
-S("zone") = "repository";
+S.zone = "repository";
 single();
 
 @RULES

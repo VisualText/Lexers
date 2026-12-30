@@ -9,7 +9,7 @@
 @NODES _ROOT
 
 @CHECK
-if (N("level",1) != N("level",3)) fail();
+if (N1.level != N3.level) fail();
 @POST
 single();
 
@@ -22,7 +22,7 @@ _keyGroup <-
     @@
 	
 @CHECK
-if (N("level",1) != N("level",3)) fail();
+if (N1.level != N3.level) fail();
 @POST
 single();
 	
@@ -35,7 +35,7 @@ _keyGroup <-
     @@
 
 @CHECK
-if (N("level",2) != N("level",4)) fail();
+if (N2.level != N4.level) fail();
 @POST
 singler(2,4);
 
@@ -48,7 +48,7 @@ _group <-
     @@
 	
 @CHECK
-if (N("level",2) != N("level",4)) fail();
+if (N2.level != N4.level) fail();
 @POST
 singler(2,4);
 

@@ -8,10 +8,10 @@
 
 @CODE
 
-G("cats") = findconcept(findroot(), "cats");
-if (!G("cats")) G("cats") = makeconcept(findroot(), "cats");
+G.cats = findconcept(findroot(), "cats");
+if (!G.cats) G.cats = makeconcept(findroot(), "cats");
 
-rmchildren(G("cats"));
+rmchildren(G.cats);
 
 @@CODE
 

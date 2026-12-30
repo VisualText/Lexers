@@ -9,7 +9,7 @@
 @NODES _ROOT
 
 @POST
-S("text") = N("$text",2);
+S.text = N2.$text;
 single();
 
 @RULES
@@ -21,7 +21,7 @@ _key <-
     @@
 	
 @POST
-S("text") = N("$text",2);
+S.text = N2.$text;
 single(); 
    
 @RULES

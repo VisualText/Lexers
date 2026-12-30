@@ -9,9 +9,9 @@
 @PATH _ROOT _keyValue
 
 @CHECK
-if (X("key",2) != "match") fail();
+if (X2.key != "match") fail();
 @POST
-S("text") = N("text");
+S.text = N.text;
 single();
 
 @RULES

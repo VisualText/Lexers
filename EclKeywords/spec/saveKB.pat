@@ -8,6 +8,6 @@
 
 @CODE
 
-kbdumptree(G("cats"),"C:\\git\\nlp\\Lexers\\kbs\\EclKeywords.kb");
+kbdumptree(G.cats,"C:\\git\\nlp\\Lexers\\kbs\\EclKeywords.kb");
 
 @@CODE

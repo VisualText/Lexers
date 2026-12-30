@@ -10,7 +10,7 @@
 
 @POST
 "output.txt" << "    <item>\n";
-"output.txt" << "      <categoryid>" << N("category") << "</categoryid>\n";
+"output.txt" << "      <categoryid>" << N.category << "</categoryid>\n";
 "output.txt" << "      <name>Integer Symbol Value</name>\n";
 "output.txt" << "      <tooltip></tooltip>\n";
 "output.txt" << "      <insertbeforecursor>%</insertbeforecursor>\n";
