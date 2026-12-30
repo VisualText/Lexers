@@ -9,7 +9,7 @@
 @NODES _ROOT
 
 @POST
-S("key") = N("text",1);
+S.key = N1.text;
 single();
 
 @RULES
@@ -19,7 +19,7 @@ _keyValue <-
     @@
 	
 @POST
-S("key") = N("text",1);
+S.key = N1.text;
 single();
 
 @RULES

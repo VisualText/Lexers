@@ -9,7 +9,7 @@
 @PATH _ROOT _keyValue _match _value
 
 @POST
-"lists.txt" << N("$text",2) << "\n";
+"lists.txt" << N2.$text << "\n";
 @RULES
 _xNIL <-
     _xWILD [one match=(\) \()]										### (1)

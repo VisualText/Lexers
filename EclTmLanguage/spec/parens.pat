@@ -9,15 +9,15 @@
 @NODES _ROOT
 
 @POST
-N("level") = G("paren level")++;
+N.level = G."paren level"++;
 @RULES
 _xNIL <-
 	\[	### (1)
 	@@
 
 @POST
-G("paren level")--;
-N("level") = G("paren level");
+G."paren level"--;
+N.level = G."paren level";
 
 @RULES
 _xNIL <-
@@ -25,7 +25,7 @@ _xNIL <-
 	@@
 	
 @POST
-N("level") = G("paren level")++;
+N.level = G."paren level"++;
 
 @RULES
 _xNIL <-
@@ -33,8 +33,8 @@ _xNIL <-
 	@@
 
 @POST
-G("paren level")--;
-N("level") = G("paren level");
+G."paren level"--;
+N.level = G."paren level";
 
 @RULES
 _xNIL <-

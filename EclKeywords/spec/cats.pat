@@ -9,7 +9,7 @@
 @NODES _ROOT
 
 @POST
-S("con") = makeconcept(G("cats"),N("$text",7));
+S.con = makeconcept(G.cats,N7.$text);
 single();
 
 @RULES

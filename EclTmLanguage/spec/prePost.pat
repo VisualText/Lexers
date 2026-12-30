@@ -9,10 +9,10 @@
 @PATH _ROOT _keyValue _match _value
 
 @POST
-X("pre",2) = N("$text",2);
-X("post",2) = N("$text",4);
-"preposts.txt" << X("$text",2) << "\n";
-"preposts.txt" << N("$text",2) << " ==== " << N("$text",4) << "\n";
+X2.pre = N2.$text;
+X2.post = N4.$text;
+"preposts.txt" << X2.$text << "\n";
+"preposts.txt" << N2.$text << " ==== " << N4.$text << "\n";
 group(2,2,"_pre");
 group(4,4,"_post");
 	

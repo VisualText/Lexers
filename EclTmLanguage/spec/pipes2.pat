@@ -9,9 +9,9 @@
 @NODES _ROOT
 
 @POST
-makeconcept(N("list",2),N("$text",3));
+makeconcept(N2.list,N3.$text);
 listadd(2,4,"false");
-"pipes.txt" << N("$text",4) << "\n";
+"pipes.txt" << N4.$text << "\n";
 
 @RULES
 _xNIL <-
